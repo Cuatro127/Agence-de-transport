@@ -1,0 +1,116 @@
+<?php
+session_start();
+?>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>À propos | Système de réservation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, Helvetica, sans-serif;
+            background:#f4f6f8;
+            color:#333;
+        }
+        header{
+            background:#4361ee;
+            color:#fff;
+            padding:20px;
+            text-align:center;
+        }
+        .container{
+            max-width:900px;
+            margin:30px auto;
+            background:#fff;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 4px 8px rgba(0,0,0,0.1);
+        }
+        h2{
+            color:#4361ee;
+            margin-top:0;
+        }
+        p{
+            line-height:1.7;
+            margin-bottom:15px;
+        }
+        ul{
+            margin-left:20px;
+        }
+        ul li{
+            margin-bottom:8px;
+        }
+        .back{
+            display:inline-block;
+            margin-top:20px;
+            padding:10px 18px;
+            background:#06d6a0;
+            color:#fff;
+            text-decoration:none;
+            border-radius:6px;
+        }
+        .back:hover{
+            opacity:0.9;
+        }
+        footer{
+            text-align:center;
+            padding:15px;
+            margin-top:30px;
+            font-size:14px;
+            color:#777;
+        }
+    </style>
+</head>
+<body>
+    
+
+<header>
+    <h1>À propos de l’application</h1>
+</header>
+
+<div class="container">
+    <h2>Présentation</h2>
+    <p>
+        Cette application est un <strong>système de réservation de voyages en bus</strong> 
+        conçu pour faciliter la gestion des voyages, des réservations et des paiements 
+        entre les clients et les administrateurs.
+    </p>
+
+    <h2>Objectifs de l’application</h2>
+    <ul>
+        <li>Permettre aux clients de consulter les voyages disponibles</li>
+        <li>Réserver des places en ligne facilement</li>
+        <li>Uploader une preuve de paiement</li>
+        <li>Permettre à l’administrateur de valider ou annuler les réservations</li>
+        <li>Améliorer l’organisation et la gestion des voyages</li>
+    </ul>
+
+    <h2>Fonctionnalités principales</h2>
+    <ul>
+        <li>Gestion des bus et des destinations</li>
+        <li>Gestion des voyages (date, heure, prix, places)</li>
+        <li>Réservations clients</li>
+        <li>Validation des paiements par l’administrateur</li>
+        <li>Interface simple, rapide et sécurisée</li>
+    </ul>
+
+    <h2>Technologies utilisées</h2>
+    <ul>
+        <li>PHP (programmation côté serveur)</li>
+        <li>MySQL (base de données)</li>
+        <li>HTML / CSS (interface utilisateur)</li>
+        <li>JavaScript (interactions dynamiques)</li>
+    </ul>
+
+    <a href="index.php" class="back">⬅ Retour à l’accueil</a>
+</div>
+
+<footer>
+    &copy; <?= date('Y') ?> – Application de réservation de bus. Tous droits réservés.
+</footer>
+
+</body>
+</html>
